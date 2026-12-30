@@ -52,8 +52,3 @@ flowchart LR
 ## Resultado
 
 Pouco depois do lançamento, uma cliente que a loja nunca tinha atendido encontrou o site pelo Google, montou o pedido e enviou tudo pronto pelo WhatsApp. A venda fechou em menos de um minuto.
-
-## Equipe
-
-- **Lorenzo de Souza Machado** · [LinkedIn](https://www.linkedin.com/in/lorenzosouzx/) · [GitHub](https://github.com/lorenzosouzx)
-- **Renzo De Carvalho Miranda**
